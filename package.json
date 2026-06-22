@@ -5,10 +5,10 @@
   "keywords": ["passport", "http", "oauth", "authn", "authentication", "authz", "authorization", "api"],
   "repository": {
     "type": "git",
-    "url": "git://github.com/jaredhanson/passport-http-oauth.git"
+    "url": "git+https://github.com/jaredhanson/passport-http-oauth.git"
   },
   "bugs": {
-    "url": "http://github.com/jaredhanson/passport-http-oauth/issues"
+    "url": "https://github.com/jaredhanson/passport-http-oauth/issues"
   },
   "author": {
     "name": "Jared Hanson",
